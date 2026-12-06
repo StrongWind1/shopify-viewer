@@ -39,6 +39,11 @@ updates:
     cooldown:
       default-days: 7
       semver-major-days: 14
+    ignore:
+      # typescript-eslint and svelte-check do not accept TypeScript 7 yet;
+      # drop this once both list it in their typescript peer range.
+      - dependency-name: typescript
+        versions: [7.x]
     groups:
       dependencies:
         applies-to: version-updates
@@ -60,6 +65,11 @@ updates:
     cooldown:
       default-days: 7
       semver-major-days: 14
+    ignore:
+      # typescript-eslint and svelte-check do not accept TypeScript 7 yet;
+      # drop this once both list it in their typescript peer range.
+      - dependency-name: typescript
+        versions: [7.x]
     groups:
       dependencies:
         applies-to: version-updates

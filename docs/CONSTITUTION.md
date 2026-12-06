@@ -330,7 +330,6 @@ deploy-worker:   ## Deploy Cloudflare Worker (requires wrangler auth)
 - `docs/DESIGN.md` -- architecture and data flow.
 - `docs/CONSTITUTION.md` -- this document.
 - `docs/SPEC.md` -- functional specification.
-- `docs/TASKS.md` -- implementation work breakdown.
 - `CHANGELOG.md` -- release history (keep-a-changelog format).
 - `SECURITY.md` -- security policy and reporting.
 - `LICENSE` -- Apache-2.0.

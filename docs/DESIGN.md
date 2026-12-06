@@ -104,8 +104,7 @@ shopify-viewer/
 │   ├── API.md                 # Shopify endpoint reference
 │   ├── DESIGN.md              # This document
 │   ├── CONSTITUTION.md        # Coding standards and quality gates
-│   ├── SPEC.md                # Functional specification
-│   └── TASKS.md               # Implementation work breakdown
+│   └── SPEC.md                # Functional specification
 ├── .github/
 │   ├── workflows/
 │   │   ├── ci.yml             # Lint + typecheck + build + deploy
